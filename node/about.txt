@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+
+    <h2 class="logo">My College</h2>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+
+  </nav>
+
+  <section class="about">
+
+    <h1>About Our College</h1>
+
+    <div class="about-container">
+
+      <img src="https://www.avcoe.org/images/gallery/1.jpg">
+
+      <div class="about-text">
+
+        <p>
+          Our college provides quality education with modern facilities.
+        </p>
+
+        <p>
+          We focus on innovation and student development.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

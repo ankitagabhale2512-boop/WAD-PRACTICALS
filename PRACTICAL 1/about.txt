@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About College</title>
+
+    <link rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+    <a class="navbar-brand" href="#">My College</a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse"
+    data-target="#navbarNav">
+
+        <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav ml-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" href="home.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+<!-- About Section -->
+
+<div class="container mt-5">
+
+    <h1 class="text-center mb-5">About Our College</h1>
+
+    <div class="row about-box align-items-center">
+
+        <div class="col-md-5">
+
+            <img src="https://i.ytimg.com/vi/rubHOh2Mz9U/maxres2.jpg"
+            class="img-fluid rounded">
+
+        </div>
+
+        <div class="col-md-7">
+
+            <h3>College Events</h3>
+
+            <p>
+                Our college organizes dance, music and cultural programs
+                for students.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="row about-box align-items-center">
+
+        <div class="col-md-5">
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.C8p4greFSixhU97wCjQwfgHaGU?rs=1&pid=ImgDetMain&o=7&rm=3"
+            class="img-fluid rounded">
+
+        </div>
+
+        <div class="col-md-7">
+
+            <h3>Teachers</h3>
+
+            <p>
+                Our teachers guide students in projects and studies.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="row about-box align-items-center mb-5">
+
+        <div class="col-md-5">
+
+            <img src="https://th.bing.com/th/id/OIP.PjU9SwIkTMc--NoUdt4OtAHaC7?w=314&h=138&c=7&r=0&o=5&pid=1.7"
+            class="img-fluid rounded">
+
+        </div>
+
+        <div class="col-md-7">
+
+            <h3>Campus</h3>
+
+            <p>
+                Our college has labs, library and sports ground.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
